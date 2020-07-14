@@ -1,4 +1,4 @@
-The Knes wiki is Unofficial and managed by @Tony48 with the Help of @CapCom and @MaguKerman
+The Knes wiki is Unofficial and managed by _**@Tony48**_ with the Help of _**@CapCom**_ and _**@MaguKerman**_
 Many thanks to them for that! They have take the time i didn't have to do it.
 This Unofficial Wiki is aviable here : 
 
